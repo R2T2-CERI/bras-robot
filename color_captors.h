@@ -36,7 +36,7 @@ void initialiserCapteurs() {
 
     if (VEML.begin()) {
       VEML.setConfiguration(VEML6040_IT_80MS, VEML6040_TRIG_DISABLE, VEML6040_AF_AUTO, VEML6040_ON);
-      Serial.print("Capteur ");
+      Serial.print("Capteur n° ");
       Serial.print(i);
       Serial.println(" pret.");
     } else {
